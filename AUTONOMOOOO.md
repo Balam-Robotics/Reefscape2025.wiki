@@ -10,4 +10,4 @@ Durante estos meses el equipo de Progra continua con prueba y error, encontrando
 
 # Finales Septiembre
 
-A finales de septiembre nuestro robot logro una gran hazaña en neustro equipo, logramos aumentar la confiabilidad del automono por mas de la mitad y no solo eso, logramos crear un automono que es capaz de meter 2 corales seguidos, esto gracias a lo que llabamos (BalamVision)[https://github.com/Balam-Robotics/Reefscape2025/wiki/BalamVision]
+A finales de septiembre nuestro robot logro una gran hazaña en neustro equipo, logramos aumentar la confiabilidad del automono por mas de la mitad y no solo eso, logramos crear un automono que es capaz de meter 2 corales seguidos, esto gracias a lo que llamamos [BalamVision])https://github.com/Balam-Robotics/Reefscape2025/wiki/BalamVision=
