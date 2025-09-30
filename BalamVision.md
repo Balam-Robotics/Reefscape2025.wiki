@@ -1,0 +1,7 @@
+# Septiembre
+
+En septiembre, despues de muchas pruebas en las cuales se ecnotnraron problemas de mecanica y electrica las cuales ya fueron resueltas, se empezo con la implementecion de vision usando nuestra Limelight y dos camaras USB. Aunque las camaras son puramente para vision del coral y nuestro climber, esta vez decidimos finalmente aprovechar el potencial que tiene neustra limelight, montandola al frente del robot para asi poder programar un subsistema que se encarga de alinear nuestro intake/outake de corales ya sea Izqueira o Derecha dependiendo de lo que el Driver decida, pero gracias a esto desiminiumos nuestro tiempo entre anotar corales por mas de la mitad ya que esto evita que tengamos que alinear el robot manualmente.
+
+# PID
+
+Pero no fue facil ya que para minimzar el error que pueda aver decidimos implementar 3 distintos PIDs para manear el robot en X (Izqueira, Derecha), Y (Adelante, Atras), y Z (Rotation) lo cual nos da la posiblidad que con solo presionar un solo boton, sin importar la orientacion del robot, siempre y cuando la Limelight tenga un april a la vista. El robot se alineara dependiendo de los valores definidos durante el periodo de calibracion, lo cual nos da una gran ventaja. 
